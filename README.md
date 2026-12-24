@@ -44,14 +44,15 @@ O projeto é um **fork independente** do mod [ClaudeCompanion](https://github.co
 
 ## Resultados
 
-O mesmo mundo e o mesmo pedido: armadura completa e cinco ferramentas de ferro, começando sem nada.
+O mesmo pedido em três mundos: armadura completa e cinco ferramentas de ferro, começando sem nada.
 
-| | Tempo | Parado na fornalha |
-|---|---:|---:|
-| Primeira medição | 13 min 48 s | 6 min |
-| **Beta 1.0** | **6 min 27 s** | **0** |
+| Mundo | Primeira medição | Beta 1.0 | Diferença |
+|---|---:|---:|---:|
+| 1 | 13 min 48 s | **6 min 27 s** | −53% |
+| 2 | 13 min 10 s | **5 min 41 s** | −57% |
+| 3 | 16 min 36 s | **8 min 49 s** | −47% |
 
-Uma rodada em cada versão, em ambiente de teste, sem mortes nas duas. A da beta terminou antes de anoitecer.
+Sem mortes em nenhuma delas. Antes, ele ficava cerca de 6 minutos parado na fornalha em cada mundo; agora, nada. É uma rodada por mundo, em ambiente de teste, e todas terminaram antes de anoitecer.
 
 ## Como funciona
 
