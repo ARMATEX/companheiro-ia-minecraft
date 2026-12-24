@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.kxinha.claudecompanion.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["PlayerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

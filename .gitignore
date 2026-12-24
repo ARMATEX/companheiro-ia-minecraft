@@ -1,0 +1,6 @@
+/build/
+/stubs-classes/
+*.class
+*.jar
+*.log
+__pycache__/
